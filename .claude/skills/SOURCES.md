@@ -16,6 +16,7 @@ from the repo root and review the diff before committing.
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) `aed9cfd32777` | gsap-core, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-performance, gsap-frameworks, gsap-utils, gsap-plugins |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) `17a34418ac30` | emil-design-eng, animation-vocabulary, apple-design, improve-animations, review-animations, fix-layout-shift, animation-performance, animate, choreograph, gestures, prototype, break-ui, interrupt-ui, find-animation-opportunities, learn-taste, pick-ui-library, ask-sonner, ask-emil, remove-animations |
 | [wshobson/agents](https://github.com/wshobson/agents) `31c8c6b062bf` | tailwind-design-system |
+| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) `d03c56bb598b` (MIT) | ig-audit, ig-caption, ig-carousel, ig-comment, ig-dm, ig-human, ig-plan, ig-profile, ig-reel, ig-reply, ig-repurpose, ig-story, ig-viral |
 
 ## Behaviour to know about
 
@@ -24,6 +25,7 @@ from the repo root and review the diff before committing.
 - **shadcn**: pre-approves `npx shadcn@latest` commands, which download from npm.
 - **web-artifacts-builder**: its scripts scaffold a Vite/React project with pnpm installs.
 - **webapp-testing**: `scripts/with_server.py` runs the server command you give it through a shell.
+- **ig-viral**: when invoked, its instructions run `python3 -m yt_dlp` to pull public YouTube Shorts view counts and auto-captions (needs yt-dlp installed). The ig-* Python helpers use only the standard library and read and write local files; none registers a hook.
 
 ## Left out on purpose
 
